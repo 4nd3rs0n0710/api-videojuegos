@@ -146,7 +146,7 @@ const eliminarVideojuego = async (req, res) => {
         if(resultado.rows.length === 0) {
             return res.status(500).json ({
                 exito: false,
-                mensaje: 'Videojuego no encontrado'
+                mensaje: 'El Videojuego no fue encontrado'
             });
         }
 

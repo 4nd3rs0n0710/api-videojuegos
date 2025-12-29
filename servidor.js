@@ -26,6 +26,7 @@ app.delete('/api/videojuegos/:id', eliminarVideojuego);
 
 const iniciarServidor = async ()=> {
     try {
+        
         await probarConexion();
 
         app.listen(port, ()=>{
